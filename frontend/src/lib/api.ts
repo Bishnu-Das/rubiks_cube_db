@@ -1,4 +1,5 @@
-const API_BASE = import.meta.env.VITE_API_URL || '/api';
+const RAW_API = (import.meta.env.VITE_API_URL || '/api').trim().replace(/\/+$/, '');
+const API_BASE = RAW_API.startsWith('http') && !RAW_API.endsWith('/api') ? `${RAW_API}/api` : RAW_API;
 
 export function getAuthToken(): string | null {
   return localStorage.getItem('cubelib_token');
