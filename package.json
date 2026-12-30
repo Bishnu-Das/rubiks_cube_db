@@ -1,0 +1,16 @@
+{
+  "name": "rubiks-cube-algorithm-library",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Production-quality database-driven Rubik's Cube CFOP Algorithm Library",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:backend": "npm --prefix backend run build",
+    "build:frontend": "npm --prefix frontend run build",
+    "prisma:generate": "npm --prefix backend run prisma:generate",
+    "prisma:migrate": "npm --prefix backend run prisma:migrate",
+    "prisma:seed": "npm --prefix backend run prisma:seed",
+    "test:backend": "npm --prefix backend run test"
+  }
+}
